@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>끄적 릴레이 — yjbrothers</title>
+<meta name="description" content="폰 하나를 주고받으며 둘이 하는 그림 게임. 20초 안에 그리고, 15초 안에 맞혀요. iPhone에서 무료. 페이지에서 바로 그려 볼 수 있어요.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fff8ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#211f28" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://myghim.github.io/apps/kkeujeok_relay/">
+<link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="apple-itunes-app" content="app-id=6832422734">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://myghim.github.io/apps/kkeujeok_relay/">
+<meta property="og:title" content="끄적 릴레이">
+<meta property="og:description" content="폰 하나를 주고받으며 둘이 하는 그림 게임. 20초 안에 그리고, 15초 안에 맞혀요.">
+<meta property="og:image" content="https://myghim.github.io/apps/kkeujeok_relay/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="끄적 릴레이. 폰 하나로 둘이 하는 그림 게임">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "끄적 릴레이",
+  "operatingSystem": "iOS",
+  "applicationCategory": "GameApplication",
+  "genre": "그림 맞히기",
+  "description": "폰 하나를 주고받으며 둘이 하는 그림 게임",
+  "inLanguage": "ko",
+  "url": "https://myghim.github.io/apps/kkeujeok_relay/",
+  "image": "https://myghim.github.io/apps/kkeujeok_relay/img/icon.webp",
+  "author": { "@type": "Organization", "name": "yjbrothers" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "sameAs": ["https://apps.apple.com/kr/app/id6832422734"]
+}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="app-name"><img src="img/icon.webp" width="256" height="256" alt="">끄적 릴레이</p>
+      <h1>그리고, 맞히고, 빵 터지는 5분</h1>
+      <p class="lede">폰 하나를 주고받으며 둘이 하는 그림 게임이에요. 한 사람이 20초 안에 그리면, 넘겨받은 사람이 15초 안에 맞혀요.</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/kr/app/id6832422734" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-apple"/></svg>App Store에서 받기</a>
+      </div>
+      <p class="fine">무료이고 회원가입이 없어요. 한 판이 끝나면 광고가 나올 수 있어요. 대한민국 App Store에서 받을 수 있고, Android는 준비 중이에요.</p>
+    </div>
+
+    <section class="try" id="try" data-state="ready" aria-labelledby="try-title">
+      <h2 id="try-title">지금 한 장 그려 볼까요?</h2>
+      <div class="bar">
+        <p class="word" id="word">제시어 <strong>붕어빵</strong></p>
+        <p class="clock" id="clock">20초</p>
+      </div>
+      <div class="time" aria-hidden="true"><span id="time"></span></div>
+      <div class="paper">
+        <canvas id="pad" width="800" height="800" role="img" aria-label="손가락이나 마우스로 그리는 종이"></canvas>
+        <img class="sample" src="img/bungeoppang.webp" width="240" height="180" alt="김이 나는 붕어빵 그림">
+        <p class="badge" id="badge" hidden></p>
+      </div>
+      <p class="say" id="say" role="status">그리기 시작을 누르면 20초가 흘러요.</p>
+      <div class="acts">
+        <button type="button" class="btn main" id="go">그리기 시작</button>
+        <button type="button" class="btn" id="swap">다른 단어</button>
+      </div>
+      <fieldset class="missions" id="missions">
+        <legend>깜짝 미션 붙여 보기</legend>
+        <label><input type="radio" name="m" value="" checked><span>없음</span></label>
+        <label><input type="radio" name="m" value="oneStroke"><span>한붓그리기</span></label>
+        <label><input type="radio" name="m" value="oneColor"><span>한 색만</span></label>
+        <label><input type="radio" name="m" value="bigBrush"><span>왕붓</span></label>
+        <label><input type="radio" name="m" value="invisibleInk"><span>투명 잉크</span></label>
+        <label><input type="radio" name="m" value="lightning"><span>번개</span></label>
+      </fieldset>
+    </section>
+  </div>
+</header>
+
+<main>
+
+  <section class="duel" aria-labelledby="duel-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="duel-title">맞히면 +1점, 그다음은 맞힌 사람이 그려요</h2>
+        <p>각자 3문제, 5문제, 7문제 중에 골라요. 끝까지 하고 더 많이 맞힌 사람이 이겨요.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>나만 보는 제시어</h3>
+          <p>버튼을 1초쯤 꾹 눌러야 화면이 열려서 옆에서 몰래 보기 어려워요. 글자나 숫자를 쓰면 반칙이에요.</p>
+          <figure class="shot"><img src="img/prompt.webp" width="660" height="1427" loading="lazy" alt="제시어 화면. 하늘에게 ‘등산’이 나왔고, 아주 굵은 붓으로만 그리는 깜짝 미션 왕붓이 붙어 있다."></figure>
+        </li>
+        <li>
+          <h3>가끔 붙는 깜짝 미션</h3>
+          <p>미션이 붙은 그림을 상대가 맞히면 그린 사람도 +1점이에요. 어려우면 준비 화면에서 끌 수 있어요. 1.4.0 버전부터 나와요.</p>
+          <figure class="shot"><img src="img/draw.webp" width="660" height="1427" loading="lazy" alt="그리기 화면. 왕붓으로 그린 두꺼운 산봉우리와 남은 시간 12초, 여덟 가지 색이 보인다."></figure>
+        </li>
+        <li>
+          <h3>바로 나오는 결과</h3>
+          <p>정답인지 바로 알려 줘요. 비슷하게 맞혔다면 둘이 합의해서 정답으로 바꿀 수 있어요.</p>
+          <figure class="shot"><img src="img/correct.webp" width="660" height="1427" loading="lazy" alt="정답 화면. 노을이 맞혀 1점을 얻고, 왕붓 미션에 성공한 하늘도 1점을 얻어 2 대 1이 됐다."></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="relay" aria-labelledby="relay-title">
+    <div class="wrap relay-grid">
+      <div>
+        <h2 id="relay-title">붕어빵이 어항이 되는 릴레이</h2>
+        <p>점수보다 웃긴 게 좋다면 릴레이 모드를 골라 보세요. 상대의 그림을 보고 쓴 답을 다시 내가 그려요. 그림 세 장이 오간 뒤에 둘이 함께 열어 봐요.</p>
+        <ol class="chain" aria-label="릴레이 예시">
+          <li><img src="img/bungeoppang.webp" width="240" height="180" loading="lazy" alt=""><span>제시어 붕어빵</span></li>
+          <li><img src="img/fish.webp" width="240" height="180" loading="lazy" alt=""><span>물고기</span></li>
+          <li><img src="img/fishbowl.webp" width="240" height="180" loading="lazy" alt=""><span>어항</span></li>
+        </ol>
+      </div>
+      <figure class="shot"><img src="img/relay.webp" width="660" height="1347" loading="lazy" alt="릴레이 결과 화면. 붕어빵으로 시작한 그림이 물고기를 거쳐 어항이 됐다."></figure>
+    </div>
+  </section>
+
+  <section class="keep" aria-labelledby="keep-title">
+    <div class="wrap keep-grid">
+      <figure class="shot"><img src="img/album.webp" width="660" height="1427" loading="lazy" alt="앨범에서 다시 연 점수 대결. 3 대 2 점수와 둘이 그린 그림이 문제별로 모여 있다."></figure>
+      <div>
+        <h2 id="keep-title">둘이 그린 건 앨범에 남아요</h2>
+        <p>끝난 판의 점수와 그림을 다시 열어 볼 수 있어요. 하트를 누른 판은 계속 남고, 나머지는 최근 것만 남아요. 점수 대결은 1.4.0 버전부터 저장돼요.</p>
+        <h3>우리만의 단어장</h3>
+        <p>둘만 아는 장소, 별명, 추억을 적어 두면 게임에 제시어로 나와요. 기본 제시어는 음식, 동물, 사물, 장소, 행동까지 300개예요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <details>
+        <summary>폰이 두 대 있어야 하나요?</summary>
+        <p>아니요. 한 대를 주고받으며 해요. 한 판에 5~10분쯤 걸려요.</p>
+      </details>
+      <details>
+        <summary>인터넷이 없어도 되나요?</summary>
+        <p>네. 게임은 인터넷 없이도 할 수 있어요.</p>
+      </details>
+      <details>
+        <summary>우리가 그린 그림은 어디에 저장되나요?</summary>
+        <p>폰 안에만 저장돼요. 이름, 그림, 답, 단어장은 밖으로 보내지 않아요. 앱 사용 통계와 오류 기록, 광고에는 Google 서비스를 써요. 자세한 내용은 <a href="https://diacoding414.github.io/apps/kkeujeok_relay/privacy-policy/">개인정보처리방침</a>에 있어요.</p>
+      </details>
+      <details>
+        <summary>추적 허용을 거절해도 되나요?</summary>
+        <p>네. 거절해도 모든 기능을 똑같이 쓸 수 있고, 맞춤형이 아닌 광고가 나와요.</p>
+      </details>
+      <details>
+        <summary>어떤 폰에서 할 수 있나요?</summary>
+        <p>iOS 15 이상인 iPhone에서 할 수 있어요.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="last" aria-labelledby="last-title">
+    <div class="wrap">
+      <h2 id="last-title">옆 사람에게 폰을 건네 보세요</h2>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/kr/app/id6832422734" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-apple"/></svg>App Store에서 받기</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="앱 정보">
+      <a href="https://diacoding414.github.io/apps/kkeujeok_relay/privacy-policy/">개인정보처리방침</a>
+      <a href="mailto:diacoding414@gmail.com">문의하기</a>
+    </nav>
+    <p>yjbrothers가 만들었어요. 화면 속 이름과 점수는 예시예요.</p>
+  </div>
+</footer>
+
+<script src="page.js" defer></script>
+</body>
+</html>
